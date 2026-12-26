@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="auto">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>页面未找到 — Tilo UI</title>
+    <link rel="icon" type="image/png" href="/assets/tilo_logo_512.png" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('tilo-ui-theme');
+          if (saved === 'light' || saved === 'dark') {
+            document.documentElement.setAttribute('data-theme', saved);
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div class="accent-bar" aria-hidden="true"></div>
+    <main class="not-found">
+      <div class="container">
+        <div class="not-found-card">
+          <p class="not-found-code">404</p>
+          <h1>没有找到这个页面</h1>
+          <p>你访问的链接可能已移动，或者路径输入有误。可以通过下方入口返回 Tilo UI 导航页或项目文档。</p>
+          <div class="not-found-actions">
+            <a class="btn btn-primary btn-sm" href="/">返回导航页</a>
+            <a class="btn btn-secondary btn-sm" href="/content-kit/">content-kit Demo</a>
+            <a class="btn btn-secondary btn-sm" href="/docx-kit/">docx-kit Demo</a>
+            <a class="btn btn-secondary btn-sm" href="https://github.com/tilo-ui" target="_blank" rel="noopener noreferrer">GitHub 组织</a>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

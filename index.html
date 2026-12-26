@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="auto">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tilo UI — 开源 AI 内容渲染与文档工程工具套件</title>
+    <meta
+      name="description"
+      content="Tilo（田螺）开源的 AI 内容渲染与文档工程工具套件：@tilo-ui/content-kit 前端流式渲染与富文本编辑 SDK、tilo-docx-kit Python Word 生成排版与质检工具包。"
+    />
+    <meta property="og:title" content="Tilo UI — 开源 AI 内容渲染与文档工程工具套件" />
+    <meta
+      property="og:description"
+      content="覆盖 AI 流式渲染、富文本协同编辑与 Python Word 高保真生成、排版及质检，共享 DocumentStyleProfile 契约，MIT 开源。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tilo-ui.github.io/" />
+    <meta property="og:image" content="https://tilo-ui.github.io/assets/tilo_logo_512.png" />
+    <link rel="icon" type="image/png" href="assets/tilo_logo_512.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('tilo-ui-theme');
+          if (saved === 'light' || saved === 'dark') {
+            document.documentElement.setAttribute('data-theme', saved);
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div class="accent-bar" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./">
+          <img src="assets/tilo_logo_512.png" alt="Tilo UI Logo" width="32" height="32" />
+          <span class="brand-text">
+            <span class="brand-name">Tilo UI</span>
+            <span class="brand-sub">Open Source</span>
+          </span>
+        </a>
+
+        <nav class="header-nav" aria-label="主导航">
+          <a class="nav-link" href="#projects">开源套件</a>
+          <a class="nav-link nav-link-hide-mobile" href="#pipeline">协同链路</a>
+          <a class="nav-link" href="https://github.com/tilo-ui" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="nav-link nav-link-hide-mobile" href="https://tilo.work" target="_blank" rel="noopener noreferrer">Tilo 官网</a>
+          <button
+            id="theme-toggle"
+            class="theme-btn"
+            type="button"
+            title="切换亮暗主题"
+            aria-label="切换亮暗主题"
+          >
+            ◐
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero-panel">
+            <div class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Tilo 田螺 · 开源文档与内容工程套件
+            </div>
+            <h1>面向 AI 与专业文档场景的开源内容工具套件</h1>
+            <p class="hero-desc">
+              脱胎于 <strong>Tilo 田螺</strong>法律工作空间生产实践，与具体业务完全解耦。前后端共享统一的
+              <code>DocumentStyleProfile</code> 排版契约，打通从 AI 流式输出、富文本协同编辑到 Python Word
+              高保真生成与质检的完整链路，全部以 MIT 协议开源。
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">查看开源套件</a>
+              <a class="btn btn-secondary" href="https://github.com/tilo-ui" target="_blank" rel="noopener noreferrer">
+                访问 GitHub 组织
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">开源套件</h2>
+              <p class="section-subtitle">两个独立演进、排版同源的核心工具包，均可按需单独引入</p>
+            </div>
+          </div>
+
+          <div class="projects-grid">
+            <!-- content-kit -->
+            <article class="project-card">
+              <div class="card-top">
+                <h3 class="project-name">@tilo-ui/content-kit</h3>
+                <span class="badge">TypeScript · React · MIT</span>
+              </div>
+              <p class="project-desc">
+                为 AI Agent 前端而生的内容渲染与编辑 SDK。提供多入口按需引入能力，覆盖静态与流式同源渲染、双向格式转换、富文本表格编辑及协同基座。
+              </p>
+              <ul class="tag-list">
+                <li>SSE 流式 Markdown</li>
+                <li>HTML⇄Markdown</li>
+                <li>Tiptap 富文本</li>
+                <li>可调列宽表格</li>
+                <li>Mermaid</li>
+                <li>Yjs 协同</li>
+                <li>法律文书规则</li>
+              </ul>
+              <div class="install-box">
+                <code>pnpm add @tilo-ui/content-kit</code>
+                <button class="copy-btn" type="button" data-copy="pnpm add @tilo-ui/content-kit">复制</button>
+              </div>
+              <p class="install-hint">
+                发布于 CNB 公开源（免凭据），请在 <code>.npmrc</code> 添加
+                <a href="https://npm.cnb.cool/tilo-work/tilo-npm-content-kit/-/packages/" target="_blank" rel="noopener noreferrer">npm.cnb.cool</a>
+                的 <code>@tilo-ui:registry</code>。
+              </p>
+              <div class="card-actions">
+                <a class="btn btn-primary btn-sm" href="https://tilo-ui.github.io/content-kit/">在线交互 Demo</a>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/tilo-ui/content-kit" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a class="btn btn-secondary btn-sm" href="https://cnb.cool/tilo-work/tilo-content-kit" target="_blank" rel="noopener noreferrer">CNB 主仓</a>
+              </div>
+            </article>
+
+            <!-- docx-kit -->
+            <article class="project-card">
+              <div class="card-top">
+                <h3 class="project-name">tilo-docx-kit</h3>
+                <span class="badge">Python 3.12+ · PyPI · MIT</span>
+              </div>
+              <p class="project-desc">
+                Python Word / DOCX 生成、排版与质检工具包。仅依赖公网标准库生态，支持高保真公文预设、底稿继承、模板体检、修订定稿与差异对比。
+              </p>
+              <ul class="tag-list">
+                <li>Markdown/HTML/TipTap 转 Word</li>
+                <li>公文与律所预设</li>
+                <li>自适应表格列宽</li>
+                <li>base_docx 底稿</li>
+                <li>模板体检</li>
+                <li>批量替换与 Diff</li>
+              </ul>
+              <div class="install-box">
+                <code>pip install tilo-docx-kit</code>
+                <button class="copy-btn" type="button" data-copy="pip install tilo-docx-kit">复制</button>
+              </div>
+              <p class="install-hint">
+                已发布至官方
+                <a href="https://pypi.org/project/tilo-docx-kit/" target="_blank" rel="noopener noreferrer">PyPI</a>，开箱可用，提供
+                <code>docx-kit</code> CLI 与 Python API。
+              </p>
+              <div class="card-actions">
+                <a class="btn btn-primary btn-sm" href="https://tilo-ui.github.io/docx-kit/">在线交互 Demo</a>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/tilo-ui/docx-kit" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a class="btn btn-secondary btn-sm" href="https://pypi.org/project/tilo-docx-kit/" target="_blank" rel="noopener noreferrer">PyPI</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="pipeline" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">协同链路</h2>
+              <p class="section-subtitle">共享 DocumentStyleProfile 排版契约，告别前端预览与导出 Word 两套样式</p>
+            </div>
+          </div>
+
+          <div class="pipeline-grid">
+            <div class="pipeline-card">
+              <span class="step-num">01</span>
+              <h3>AI 流式输出</h3>
+              <p>
+                通过 <code>StreamingMarkdown</code> 实时渲染后端 SSE token 流，静态与增量渲染共用同一套规则与插件，避免半截表格闪烁或排版跳动。
+              </p>
+            </div>
+
+            <div class="pipeline-card">
+              <span class="step-num">02</span>
+              <h3>富文本精修与协同</h3>
+              <p>
+                借助 <code>RichEditor</code>、<code>ResizableTable</code> 与 Yjs 协同基座，在同一份文档内完成 HTML⇄Markdown 双向转换、列宽持久化与多人协作编辑。
+              </p>
+            </div>
+
+            <div class="pipeline-card">
+              <span class="step-num">03</span>
+              <h3>Word 交付与质检</h3>
+              <p>
+                使用 <code>tilo-docx-kit</code> 按相同 <code>DocumentStyleProfile</code> 导出 <code>.docx</code>，支持参考底稿继承、模板体检、批量替换与修订 Diff 报告。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>MIT License © 2026 Tilo Work</div>
+        <div class="footer-links">
+          <a href="https://github.com/tilo-ui" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://tilo.work" target="_blank" rel="noopener noreferrer">Tilo 官网</a>
+          <a href="https://cnb.cool/tilo-work" target="_blank" rel="noopener noreferrer">CNB</a>
+          <a href="mailto:ahaufox@vip.qq.com">ahaufox@vip.qq.com</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var root = document.documentElement;
+        var toggle = document.getElementById('theme-toggle');
+
+        function updateIcon() {
+          var current = root.getAttribute('data-theme');
+          if (current === 'dark') {
+            toggle.textContent = '☾';
+            toggle.setAttribute('aria-label', '当前暗色，点击切换亮色');
+          } else if (current === 'light') {
+            toggle.textContent = '☀';
+            toggle.setAttribute('aria-label', '当前亮色，点击切换暗色');
+          } else {
+            toggle.textContent = '◐';
+            toggle.setAttribute('aria-label', '跟随系统主题，点击切换');
+          }
+        }
+
+        if (toggle) {
+          updateIcon();
+          toggle.addEventListener('click', function () {
+            var current = root.getAttribute('data-theme');
+            var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            var next;
+            if (current === 'light') {
+              next = 'dark';
+            } else if (current === 'dark') {
+              next = 'light';
+            } else {
+              next = prefersDark ? 'light' : 'dark';
+            }
+            root.setAttribute('data-theme', next);
+            try {
+              localStorage.setItem('tilo-ui-theme', next);
+            } catch (e) {}
+            updateIcon();
+          });
+        }
+
+        var copyButtons = document.querySelectorAll('.copy-btn[data-copy]');
+        copyButtons.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var text = btn.getAttribute('data-copy');
+            if (!text) return;
+            var done = function () {
+              btn.textContent = '已复制';
+              btn.classList.add('copied');
+              setTimeout(function () {
+                btn.textContent = '复制';
+                btn.classList.remove('copied');
+              }, 1600);
+            };
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(text).then(done).catch(function () {
+                fallbackCopy(text, done);
+              });
+            } else {
+              fallbackCopy(text, done);
+            }
+          });
+        });
+
+        function fallbackCopy(text, cb) {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try {
+            document.execCommand('copy');
+            cb();
+          } catch (e) {}
+          document.body.removeChild(ta);
+        }
+      })();
+    </script>
+  </body>
+</html>
